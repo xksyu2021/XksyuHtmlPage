@@ -105,7 +105,7 @@
     box-sizing: border-box;
     border: 1px solid #b1b1b1;
     border-radius: 10px; 
-    width: 400px;
+    width: 450px;
     padding: 20px;
     transition: background-color 0.7s ease;
 }
@@ -136,7 +136,7 @@
 }
 
 .news{
-    width: 1240px;
+    width: 1400px;
     justify-content: flex-start;
     margin-bottom: 40px;
     font-size: larger;
